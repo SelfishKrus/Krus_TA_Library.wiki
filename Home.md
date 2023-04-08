@@ -1,8 +1,5 @@
 Welcome to the Krus_TA_Library wiki!
 
-# Table of Contents 
-### 1 - Tessellation Shader
-
 ***
 
 # 1 - Tessellation Shader

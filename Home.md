@@ -1,4 +1,4 @@
-Welcome to the Krus_TA_Library wiki!
+Suit yourself.
 
 ***
 
